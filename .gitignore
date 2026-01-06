@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+profiling-env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large ML artifacts (optional – see note below)
+*.pkl
+
+# OS
+.DS_Store
